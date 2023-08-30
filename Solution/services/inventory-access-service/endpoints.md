@@ -8,7 +8,7 @@
 
 **Event Schema:** [Axis Inventory Access Update](../../events.md#axis-inventory-access-update)
 
-**Use Case:** [Upsert](domain.md#upsert)
+**Use Case:** [Upsert](./domain.md#upsert)
 
 **Handler rules:**
 
@@ -23,7 +23,7 @@
 
 **Event Schema:** [Axis Inventory Access Delete](../../events.md#axis-inventory-access-delete)
 
-**Use Case:** [Delete](domain.md#delete)
+**Use Case:** [Delete](./domain.md#delete)
 
 **Handler rules:**
 
@@ -60,6 +60,6 @@ The `Origin` header should be used to provide information on where a request cam
 |-----------|--------|-----------|-------|
 | ClientRef | string | URL Param |       |
 
-**Use Case:** [GetClientAccess](domain.md#get-client-access)
+**Use Case:** [GetClientAccess](./domain.md#get-client-access)
 
 ---

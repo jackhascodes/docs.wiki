@@ -1,6 +1,6 @@
 ## Domain
 
-(see [Domain Overview](inventory-access-service/domain.md))
+(see [Domain Overview](./inventory-access-service/domain.md))
 
 Consortia consist of parent libraries and their children, who may also be their own parents.
 
@@ -48,11 +48,11 @@ show up in search results with the relevant availability flagged.
   ![Inventory Access Relationships - bundle 1 unsubscribedpng.png](.diagrams%2FInventory%20Access%20Relationships%20-%20bundle%201%20unsubscribedpng.png)
 ## Endpoints
 
-(see: [Endpoints](inventory-access-service/endpoints.md))
+(see: [Endpoints](./inventory-access-service/endpoints.md))
 
 ## Data Providers
 
-(see: [Data Providers](inventory-access-service/data-providers.md))
+(see: [Data Providers](./inventory-access-service/data-providers.md))
 The Inventory Access service will maintain its own persistence repository.
 
 ## Architectural Overview

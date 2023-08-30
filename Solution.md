@@ -11,17 +11,17 @@ majority of these entities will be libraries, but may be other things such as su
 entities. 
 
 ## Services
-(see also: [Services](Solution/services.md))
+(see also: [Services](./Solution/services.md))
 
 To handle the state changes, and keep the index up to date
 
 ## Injection Points
-(see also: [Injection Points](Solution/injection-points.md))
+(see also: [Injection Points](./Solution/injection-points.md))
 
 Changes to existing services will need to be made in order to generate events which are consumed by new services.
 
 ## Data Structures
-(see also: [Data Structures](Solution/data-structures.md))
+(see also: [Data Structures](./Solution/data-structures.md))
 
 Search records in ACS will be stored in a nested document structure composed of title data, with libraries having access
 to a title being an array of inventory data inside the title document. This meets the requirement to minimize index size
@@ -44,14 +44,14 @@ TitleRecord:
 Because ACS has a hard limit of 3000 complex collections per document, and we may have titles which are owned by more 
 than 3000 libraries, this solution needs a way to partition the documents such that every library which owns a title may
 be represented. To that end, we have decided to implement the concept of "regions". (see also: 
-[Data Structures/Regions](Solution/data-structures.md#regions))
+[Data Structures/Regions](./Solution/data-structures.md#regions))
 
 Please note that because we may have other complex fields in the title document, we cannot guarantee 3000 slots for 
 library inventory alone. Therefore, we may allocate only 2500 libraries to a title.
 
 
 ## Events
-(see also: [Events](Solution/events.md))
+(see also: [Events](./Solution/events.md))
 
 In order to keep the index up to date, we must be able to handle state changes for inventory and titles.
 
@@ -73,7 +73,7 @@ The following state changes have been identified.
     * A library is deleted
 
 ## Infrastructure
-(see also: [Infrastructure](Solution/infrastructure.md))
+(see also: [Infrastructure](./Solution/infrastructure.md))
 
 ## Migration
 Each service described in these docs outlines its own migration. However, the majority are reliant on the Axis Poller 

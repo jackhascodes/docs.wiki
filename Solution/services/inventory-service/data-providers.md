@@ -39,11 +39,11 @@ things like BTKey aliasing of products, this should be a relational database.
 
 This should be a soft delete, updating the relevant record's DeletedAt timestamp to now.
 
-### Get(int ProductID, int InventoryID): [Inventory](domain.md#inventory)
+### Get(int ProductID, int InventoryID): [Inventory](./domain.md#inventory)
 
 Retrieve a single inventory record with the relevant primary key
 
-### GetByProductID(int ProductID): [Inventory](domain.md#inventory)[]
+### GetByProductID(int ProductID): [Inventory](./domain.md#inventory)[]
 
 This should retrieve all matching inventory items regardless of availability or scoping.
 
@@ -66,7 +66,7 @@ Resultset should look like:
 | 123  | 1           | 0         | def-ghi | XPS    | g            | 0000-00-00 |
 | 123  | 3           | 1         | abc-def | EPUB   | m            | 0000-00-00 |
 
-### GetByAvailableInventory(int[] ProductID, int[] InventoryIDList): [Inventory](domain.md#inventory)
+### GetByAvailableInventory(int[] ProductID, int[] InventoryIDList): [Inventory](./domain.md#inventory)
 
 This should retrieve the most available state (excluding scoped) for products in a given set of inventories.
 
@@ -99,6 +99,6 @@ Resultset should look like:
 | 456  | 2           | 0         | ghi-jkl | EPUB   | g            | 0000-00-00 |
 | 789  | 1           | 1         | mno-pqr | EPUB   | g            | 0000-00-00 |
 
-### Save([Inventory](domain.md#inventory) inventory): bool
+### Save([Inventory](./domain.md#inventory) inventory): bool
 
 This should be an upsert with inventoryID and productID as a composite primary key.

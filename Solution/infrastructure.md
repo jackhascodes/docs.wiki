@@ -6,7 +6,7 @@ These are the infrastructure pieces required.
 Azure Cognitive Search will be used to store searchable data for titles and their relevant inventories.
 It will be consumed by the search service to retrieve title results.
 
-[Azure Cognitive Search Docs](https://learn.microsoft.com/en-us/rest/api/searchservice/)
+[Azure Cognitive Search Docs](./https://learn.microsoft.com/en-us/rest/api/searchservice/)
 
 ## SQL Server
 SQL Server will be used to persist relational data.
@@ -15,19 +15,19 @@ SQL Server will be used to persist relational data.
 The existing database used by Boundless and VendorAPI
 
 ### InventoryService
-A new database for the [Inventory microservice](services/inventory-service.md)
+A new database for the [Inventory microservice](./services/inventory-service.md)
 
 ### TitleService
-A new database for the [Title microservice](services/title-etl.md)
+A new database for the [Title microservice](./services/title-etl.md)
 
 ## Azure CosmosDB
 
 Cosmos is a document store which will be used as the ingestion source for [Azure Cognitive Search](#azure-cognitive-search)
 
-[Azure CosmosDB documentation](https://learn.microsoft.com/en-us/azure/cosmos-db/)
+[Azure CosmosDB documentation](./https://learn.microsoft.com/en-us/azure/cosmos-db/)
 
 ## Azure Event Hubs
-(see [Azure EventHubs documentation](https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about))
+(see [Azure EventHubs documentation](./https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about))
 
 Event Hubs will be used to handle event messaging throughout the ecosystem.
 

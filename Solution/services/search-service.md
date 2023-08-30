@@ -3,17 +3,17 @@
 
 ## Domain
 
-(see [Domain Overview](search-service/domain.md))
+(see [Domain Overview](./search-service/domain.md))
 
 The Search Service performs searches.
 
 ## Endpoints
 
-(see: [Endpoints](search-etl/endpoints.md))
+(see: [Endpoints](./search-etl/endpoints.md))
 
 ## Data Providers
 
-(see: [Data Providers](search-etl/data-providers.md))
+(see: [Data Providers](./search-etl/data-providers.md))
 The Search Service combines a number of services in order to provide complete search results. It does not maintain its
 own repository at this time.
 

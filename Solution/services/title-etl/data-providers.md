@@ -55,6 +55,6 @@ Maybe we can leverage the TitleInfo mongo db for persistence, since it's coverin
 
 ## Required Methods
 
-* Get(int ProductID, int LibraryID): [Inventory](domain.md#inventory)
-* GetByProductID(int ProductID): [Inventory](domain.md#inventory)
-* Save([Inventory](domain.md#inventory) inventory): bool
+* Get(int ProductID, int LibraryID): [Inventory](./domain.md#inventory)
+* GetByProductID(int ProductID): [Inventory](./domain.md#inventory)
+* Save([Inventory](./domain.md#inventory) inventory): bool

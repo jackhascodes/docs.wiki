@@ -18,6 +18,6 @@ The Inventory Access service will maintain its own persistence repository.
 
 ## Required Methods
 
-* Get(string ClientRef, string InventoryRef): [InventoryAccess](domain.md#inventoryaccess)
-* GetByClient(string ClientRef): [InventoryAccess](domain.md#inventoryaccess)
-* Save([InventoryAccess](domain.md#inventoryaccess) inventoryAccess): bool
+* Get(string ClientRef, string InventoryRef): [InventoryAccess](./domain.md#inventoryaccess)
+* GetByClient(string ClientRef): [InventoryAccess](./domain.md#inventoryaccess)
+* Save([InventoryAccess](./domain.md#inventoryaccess) inventoryAccess): bool

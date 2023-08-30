@@ -30,11 +30,11 @@ There are effectively 2 kinds of update which may affect data:
 * A Library's access or availability is updated.
 
 ## Requirements Overview
-Full documentation of requirements may be found [here](Requirements.md).
+Full documentation of requirements may be found [here](./Requirements.md).
 
 ## Solution Overview
-Full documentation of the solution design may be found [here](Solution.md). These documents are intended to 
+Full documentation of the solution design may be found [here](./Solution.md). These documents are intended to 
 describe the data structures, service relationships and other implementation design details used to build Search.
 
 ## Delivery Checklist
-A brief document to keep track of components required for delivery may be found [here](Delivery.md)
+A brief document to keep track of components required for delivery may be found [here](./Delivery.md)

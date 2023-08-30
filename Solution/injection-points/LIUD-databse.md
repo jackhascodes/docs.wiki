@@ -9,7 +9,7 @@ To facilitate moving "events" out of OMNE, current batch stored procedures will 
 results into the new event_queue table (see also: [Axis Poller](../services/axis-poller.md))
 
 Prefer `+`
-over `CONCAT()` ([see here](https://stevestedman.com/2021/01/performance-string-concatenation-in-sql-server/))
+over `CONCAT()` ([see here](./https://stevestedman.com/2021/01/performance-string-concatenation-in-sql-server/))
 
 ## dbo.AddNewLibrary
 

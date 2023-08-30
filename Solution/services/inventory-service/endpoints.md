@@ -8,7 +8,7 @@
 
 **Event Schema:** [Axis Inventory Checkout](../../events.md#axis-inventory-checkout)
 
-**Use Case:** [Increment](domain.md#increment)
+**Use Case:** [Increment](./domain.md#increment)
 
 **Handler rules:**
 
@@ -23,7 +23,7 @@
 
 **Event Schema:** [Axis Inventory Delete](../../events.md#axis-inventory-delete)
 
-**Use Case:** [Delete](domain.md#delete)
+**Use Case:** [Delete](./domain.md#delete)
 
 **Handler rules:**
 
@@ -37,7 +37,7 @@
 
 **Event Schema:** [Axis Checkout](../../events.md#axis-inventory-quantity-change)
 
-**Use Case:** [Quantity Change](domain.md#quantity-change)
+**Use Case:** [Quantity Change](./domain.md#quantity-change)
 
 **Handler rules:**
 
@@ -52,7 +52,7 @@
 
 **Event Schema:** [Axis Checkout](../../events.md#axis-inventory-return)
 
-**Use Case:** [Increment](domain.md#increment)
+**Use Case:** [Increment](./domain.md#increment)
 
 **Handler rules:**
 
@@ -67,7 +67,7 @@
 
 **Event Schema:** [Axis Checkout](../../events.md#axis-inventory-scope-change)
 
-**Use Case:** [Scope](domain.md#scope)
+**Use Case:** [Scope](./domain.md#scope)
 
 **Handler rules:**
 
@@ -82,7 +82,7 @@
 
 **Event Schema:** [Axis Checkout](../../events.md#axis-inventory-upsert)
 
-**Use Case:** [Upsert](domain.md#upsert)
+**Use Case:** [Upsert](./domain.md#upsert)
 
 ---
 
@@ -114,7 +114,7 @@ The `Origin` header should be used to provide information on where a request cam
 | ProductID | int  | URL Param |       |
 | ClientID  | int  | URL Param |       |
 
-**Use Case:** [Get](domain.md#getbyavailableinventory) 
+**Use Case:** [Get](./domain.md#getbyavailableinventory) 
 
 ---
 
@@ -126,4 +126,4 @@ The `Origin` header should be used to provide information on where a request cam
 |-----------|------|-----------|-------|
 | ProductID | int  | URL Param |       |
 
-**Use Case:** [Get By ProductID](domain.md#getbyproductid)
+**Use Case:** [Get By ProductID](./domain.md#getbyproductid)

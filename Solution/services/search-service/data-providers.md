@@ -2,7 +2,7 @@
 
 ## Azure Cognitive Search
 
-(See also: [Azure Cognitive Search REST API](https://learn.microsoft.com/en-us/rest/api/searchservice/search-documents))
+(See also: [Azure Cognitive Search REST API](./https://learn.microsoft.com/en-us/rest/api/searchservice/search-documents))
 
 Azure Cognitive Search (ACS) is the search engine component. It is populated by [SearchETL](../search-etl.md).
 
@@ -23,7 +23,7 @@ Queries made to ACS will send at minimum:
 ### Azure Cognitive Search Response
 
 For a more complete explanation of the response from Cognitive Search, please
-see [here](https://learn.microsoft.com/en-us/rest/api/searchservice/search-documents#response)
+see [here](./https://learn.microsoft.com/en-us/rest/api/searchservice/search-documents#response)
 
 | Field                      | Type | Notes                                                                                                                       |
 |----------------------------|------|-----------------------------------------------------------------------------------------------------------------------------|
@@ -72,7 +72,7 @@ see [here](https://learn.microsoft.com/en-us/rest/api/searchservice/search-docum
 | SubTitle             | string                    |                                                                                                                                                  |
 | SupplierDesc         | string                    |                                                                                                                                                  |
 | UpdatedAt            | int                       | a yyyymmdd formatted date as an integer for the date that triggered an update to this document                                                   |
-| _ts                  | timestamp                 | a timestamp of when this document was updated (see [Cosmos Indexing](https://learn.microsoft.com/en-us/azure/search/search-howto-index-cosmosdb) |
+| _ts                  | timestamp                 | a timestamp of when this document was updated (see [Cosmos Indexing](./https://learn.microsoft.com/en-us/azure/search/search-howto-index-cosmosdb) |
 
 ### Facet
 

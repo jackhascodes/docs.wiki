@@ -13,14 +13,14 @@ point.
 
 Libraries are currently the only entity type capable of checking out titles, but for maximum flexibility, it would be
 helpful to begin thinking of libraries which check out items from an inventory as clients of that inventory. (See also
-[Inventory Access Service](inventory-access-service.md)
+[Inventory Access Service](./inventory-access-service.md)
 
 ## Domain
 
-(see [Domain Overview](inventory-service/domain.md))
+(see [Domain Overview](./inventory-service/domain.md))
 
 The Inventory Service is intended to condense availability data for use in other services (initially, and primarily,
-[Search ETL](search-etl.md)).
+[Search ETL](./search-etl.md)).
 
 Inventory will take availability updates and minimize the representation of an available inventory item to a trinary
 integer, where:
@@ -42,7 +42,7 @@ Other library-specific details regarding an inventory item include:
 
 ## Endpoints
 
-(see: [Endpoints](inventory-service/endpoints.md))
+(see: [Endpoints](./inventory-service/endpoints.md))
 
 Access to Inventory use cases is primarily event based, as it is intended to primarily be a transformer of data.
 However, because of the ["notice event" pattern](../events/patterns.md) used by the majority of publishers, there must

@@ -8,7 +8,7 @@
 
 **Event Schema:** [Axis Title Deleted](../../events.md#axis-inventory-checkout)
 
-**Use Case:** [Delete](domain.md#delete)
+**Use Case:** [Delete](./domain.md#delete)
 
 **Handler rules:**
 
@@ -21,7 +21,7 @@
 
 **Event Schema:** [Axis Title Updated](../../events.md#axis-inventory-delete)
 
-**Use Case:** [Upsert](domain.md#upsert)
+**Use Case:** [Upsert](./domain.md#upsert)
 
 **Handler rules:**
 
@@ -55,4 +55,4 @@ The `Origin` header should be used to provide information on where a request cam
 |-----------|------|-----------|-------|
 | ProductID | int  | URL Param |       |
 
-**Use Case:** [Get](domain.md#get)
+**Use Case:** [Get](./domain.md#get)

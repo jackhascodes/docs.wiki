@@ -4,16 +4,16 @@
 
 ## Domain
 
-(see [Domain Overview](title-etl/domain.md))
+(see [Domain Overview](./title-etl/domain.md))
 
 The Title ETL service is intended to condense title data for use in other services (initially, and primarily,
-[Search ETL](search-etl.md)).
+[Search ETL](./search-etl.md)).
 
 The main purpose of condensing title data is to eliminate duplication due to (e.g.) BTKey variants and ISBN updates.
 
 ## Endpoints
 
-(see: [Endpoints](title-etl/endpoints.md))
+(see: [Endpoints](./title-etl/endpoints.md))
 
 Access to Title use cases is primarily event based, as the service is intended to primarily be a transformer of data.
 However, because of the ["notice event" pattern](../events/patterns.md) used by the majority of publishers, there must
@@ -23,7 +23,7 @@ Therefore, the Title ETL service has Event endpoints and REST endpoints.
 
 ## Data Providers
 
-(see: [Data Providers](title-etl/data-providers.md))
+(see: [Data Providers](./title-etl/data-providers.md))
 The Title ETL service will maintain its own persistence repository. To enable efficient and extensible storage of
 things like ISBN aliasing of products, this should be a relational database.
 

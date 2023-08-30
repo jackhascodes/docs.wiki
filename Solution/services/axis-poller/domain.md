@@ -28,7 +28,7 @@ Poll should:
 *Repo:*
 
 * Reserve(uuid ID, int amount): bool
-* Get(uuid ID): [QueueJob](queuejob)
+* Get(uuid ID): [QueueJob](./queuejob)
 * UpdateByJobID(int ID, bool status): bool
 * UpdateByReservationID(uuid ID, bool status): bool
 

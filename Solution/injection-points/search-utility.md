@@ -13,7 +13,7 @@ responsibility of the caller, as it is currently.
 Moving forward, the search service will be called directly.
 
 For more information on where these methods are currently being called from, please
-see [Touch Points](search-utility/touch-points.md).
+see [Touch Points](./search-utility/touch-points.md).
 
 ## Methods
 
@@ -209,7 +209,7 @@ Return result.Resultset mapped to ICollection<[BookInfo](#bookinfo)>
 * string btkey
 * string libraryID
 
-Fairly sure this can be dummied to maintain contracts. See [usage](search-utility/touch-points.md#getbookdetail-0)
+Fairly sure this can be dummied to maintain contracts. See [usage](./search-utility/touch-points.md#getbookdetail-0)
 
 **Returns:** [BookDetail](#bookdetail)
 
@@ -222,7 +222,7 @@ Params:
 * string isbn
 * string libraryID
 
-Fairly sure this can be dummied to maintain contracts. See [usage](search-utility/touch-points.md#getbookdetailbyisbn-0)
+Fairly sure this can be dummied to maintain contracts. See [usage](./search-utility/touch-points.md#getbookdetailbyisbn-0)
 
 Returns: [BookDetail](#bookdetail)
 

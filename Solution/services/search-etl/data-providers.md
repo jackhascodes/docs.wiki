@@ -40,7 +40,7 @@ Search ETL will persist data in CosmosDB, which will be set up as a datasource f
 | SubTitle             | string                    |                                                                                                                                                  |
 | SupplierDesc         | string                    |                                                                                                                                                  |
 | UpdatedAt            | int                       | a yyyymmdd formatted date as an integer for the date that triggered an update to this document                                                   |
-| _ts                  | timestamp                 | a timestamp of when this document was updated (see [Cosmos Indexing](https://learn.microsoft.com/en-us/azure/search/search-howto-index-cosmosdb) |
+| _ts                  | timestamp                 | a timestamp of when this document was updated (see [Cosmos Indexing](./https://learn.microsoft.com/en-us/azure/search/search-howto-index-cosmosdb) |
 
 ### Inventory
 

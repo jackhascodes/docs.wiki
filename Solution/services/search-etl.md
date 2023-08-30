@@ -4,20 +4,20 @@
 
 ## Domain
 
-(see [Domain Overview](search-etl/domain.md))
+(see [Domain Overview](./search-etl/domain.md))
 
 The Search ETL domain handles stitching together of titles and availability data for
 ingestion by Azure Cognitive Search.
 
 ## Endpoints
 
-(see: [Endpoints](search-etl/endpoints.md))
+(see: [Endpoints](./search-etl/endpoints.md))
 
 Access to Search ETL use cases is primarily event based, as the service is intended to primarily be a transformer of data.
 
 ## Data Providers
 
-(see: [Data Providers](search-etl/data-providers.md))
+(see: [Data Providers](./search-etl/data-providers.md))
 The Searh ETL service will maintain its own persistence repository. This will be a document store database.
 
 

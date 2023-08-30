@@ -4,7 +4,7 @@
 
 ## Domain
 
-(see [Domain Overview](axis-poller/domain.md))
+(see [Domain Overview](./axis-poller/domain.md))
 
 A table will be added to take a queue, from which the poller will gather X records per run until no more remain, then it
 will sleep. The records will be pushed straight into the event bus for processing by downstream services.
@@ -20,13 +20,13 @@ we're looking for.
 
 ## Endpoints
 
-(see: [Endpoints](axis-poller/endpoints.md))
+(see: [Endpoints](./axis-poller/endpoints.md))
 
 Axis Poller's primary endpoint will be a command execution which initiates the retrieval loop.
 
 ## Data Providers
 
-(see: [Data Providers](axis-poller/data-providers.md))
+(see: [Data Providers](./axis-poller/data-providers.md))
 
 ## Architectural Overview
 

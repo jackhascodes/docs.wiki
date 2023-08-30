@@ -25,7 +25,7 @@ The Axis Poller will require a new table in LIUD, from which it will pull awaiti
 #### Reserve(uuid id, int amount)
 Reserve a number of records. 
 
-#### Get(uuid ID): [QueueJob](domain.md#queuejob)
+#### Get(uuid ID): [QueueJob](./domain.md#queuejob)
 Retrieve all records with a given reservation ID.
 
 #### UpdateByEventID(int ID, bool status)
@@ -37,5 +37,5 @@ Set the status of all events with a given reservation ID.
 ## EventBus
 Uses [Azure EventHub](../../infrastructure#azure-eventhub)
 ### Methods
-#### Publish([Event](domain.md#event) event): bool
+#### Publish([Event](./domain.md#event) event): bool
 Send the event to [EventHub](../../infrastructure#azure-eventhub)
